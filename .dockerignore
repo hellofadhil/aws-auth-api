@@ -1,0 +1,7 @@
+.env
+.git
+.github
+tmp
+dist
+bin
+coverage.out
